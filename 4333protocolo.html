@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Protocolo de transferencia de archivos</title>
+
+  <style>
+    body{
+      margin:0;
+      background:#202020;
+      color:white;
+      font-family:Tahoma, sans-serif;
+    }
+
+    .titulo{
+      background:gray;
+      color:black;
+      text-align:center;
+      padding:22px;
+      font-size:32px;
+      font-weight:bold;
+    }
+
+    .contenedor{
+      width:90%;
+      margin:auto;
+      padding:30px 0;
+    }
+
+    .principal{
+      background:#3b3b3b;
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+      margin-bottom:35px;
+    }
+
+    .principal img{
+      margin-top:20px;
+      border-radius:12px;
+    }
+
+    .fila{
+      display:flex;
+      flex-wrap:wrap;
+      gap:25px;
+      justify-content:center;
+      margin-top:25px;
+    }
+
+    .box{
+      background:#474747;
+      width:43%;
+      min-width:300px;
+      padding:25px;
+      border-radius:18px;
+      text-align:center;
+    }
+
+    .box h2{
+      background:#5a5a5a;
+      padding:12px;
+      border-radius:10px;
+    }
+
+    .box img{
+      margin-top:18px;
+      border-radius:12px;
+    }
+
+    .extra{
+      margin-top:35px;
+      background:#3b3b3b;
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+    }
+
+    ul{
+      list-style-position:inside;
+      padding:0;
+    }
+
+    li{
+      margin:10px 0;
+    }
+
+    p{
+      line-height:1.8;
+    }
+
+    button{
+      position:fixed;
+      top:15px;
+      right:15px;
+      background:black;
+      color:white;
+      padding:10px 20px;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+    }
+  </style>
+</head>
+
+<body>
+
+<button onclick="window.location.href='intro.html'">
+Regresar
+</button>
+
+<div class="titulo">
+4.3 PROTOCOLO DE TRANSFERENCIA DE ARCHIVOS
+</div>
+
+<div class="contenedor">
+
+<div class="principal">
+
+<p>
+Los protocolos de transferencia de archivos son sistemas de comunicación utilizados para enviar y recibir información entre computadoras mediante redes.<br>
+Estos protocolos permiten compartir archivos de manera rápida y organizada entre clientes y servidores.<br>
+Son ampliamente utilizados en servidores web, administración de sitios y almacenamiento remoto.<br>
+Gracias a estas tecnologías es posible transferir documentos, imágenes, programas y bases de datos a través de Internet.<br>
+Actualmente existen distintos protocolos diseñados para mejorar velocidad, seguridad y compatibilidad.<br>
+Los protocolos de transferencia son fundamentales para el funcionamiento de servicios digitales modernos.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyfzQBSw3XCDuUc9lhE2kkw56D-UFMAzk7GQ&s" width="260px" height="200px">
+
+</div>
+
+<div class="fila">
+
+<div class="box">
+
+<h2>FTP</h2>
+
+<p>
+FTP significa File Transfer Protocol o Protocolo de Transferencia de Archivos.<br>
+Es uno de los protocolos más antiguos y utilizados para transferir información entre equipos.<br>
+Permite subir y descargar archivos desde servidores remotos.<br>
+FTP funciona mediante conexiones cliente-servidor y requiere autenticación de usuario.<br>
+Aunque sigue siendo utilizado, posee limitaciones importantes en seguridad.<br>
+</p>
+
+<img src="https://cyberhoot.com/wp-content/uploads/2020/02/main-qimg-0fdf2c9fdedff2f4576874b57c662bbf.png" width="270px" height="170px">
+
+</div>
+
+<div class="box">
+
+<h2>SFTP</h2>
+
+<p>
+SFTP es una versión segura del protocolo de transferencia de archivos.<br>
+Utiliza cifrado SSH para proteger la información durante la comunicación.<br>
+Esto evita que contraseñas y archivos sean interceptados por terceros.<br>
+SFTP es ampliamente utilizado en servidores modernos y entornos empresariales.<br>
+Además, ofrece mayor seguridad para transferencias sensibles.<br>
+</p>
+
+<img src="https://assets-blog.hostgator.mx/wp-content/uploads/2021/07/como-funciona-o-protocolo-sftp.webp" width="300px" height="170px">
+
+</div>
+
+</div>
+
+<div class="fila">
+
+<div class="box">
+
+<h2>FTPS</h2>
+
+<p>
+FTPS es una versión de FTP que incorpora certificados SSL/TLS para mejorar la seguridad.<br>
+Este protocolo protege las conexiones mediante cifrado de datos.<br>
+Es utilizado principalmente en organizaciones que requieren transferencia segura de archivos.<br>
+Además, mantiene compatibilidad con muchos sistemas FTP tradicionales.<br>
+Actualmente es una alternativa segura frente al FTP clásico.<br>
+</p>
+
+<img src="https://oestesi.com/home/wp-content/uploads/sftp-procolo-seguro.jpg" width="250px" height="170px">
+
+</div>
+
+<div class="box">
+
+<h2>CLIENTES FTP</h2>
+
+<p>
+Los clientes FTP son programas utilizados para conectarse a servidores remotos.<br>
+Entre los más conocidos se encuentran FileZilla, WinSCP y Cyberduck.<br>
+Estas aplicaciones permiten administrar archivos mediante interfaces gráficas sencillas.<br>
+Además, facilitan subir páginas web y realizar respaldos de información.<br>
+Muchos desarrolladores utilizan clientes FTP diariamente.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDKaeypepm1KXMmYK3FcQh_71WsttgEEWZ5w&s" width="300px" height="170px">
+
+</div>
+
+</div>
+
+<div class="extra">
+
+<h2>VENTAJAS DE LOS PROTOCOLOS DE TRANSFERENCIA</h2>
+
+<ul>
+<li>Permiten compartir archivos rápidamente.</li>
+<li>Facilitan la administración remota de servidores.</li>
+<li>Ayudan a respaldar información importante.</li>
+<li>Ofrecen acceso a archivos desde cualquier lugar.</li>
+<li>Algunos protocolos incorporan sistemas avanzados de seguridad.</li>
+<li>Son fundamentales para el desarrollo web y redes.</li>
+</ul>
+
+<img src="https://genuinocloud.com/wp-content/uploads/2021/02/0-2.png" width="390px" height="210px">
+
+</div>
+
+<div class="extra">
+
+<h2>IMPORTANCIA ACTUAL</h2>
+
+<p>
+Los protocolos de transferencia de archivos continúan siendo esenciales en Internet y redes empresariales.<br>
+Permiten administrar páginas web, compartir documentos y mantener comunicación entre servidores.<br>
+Además, ayudan a proteger información mediante sistemas de cifrado y autenticación.<br>
+Actualmente millones de transferencias se realizan diariamente utilizando FTP, SFTP y FTPS.<br>
+La evolución de estas tecnologías continúa mejorando velocidad, seguridad y eficiencia en la comunicación digital.<br>
+</p>
+
+<img src="https://pandorafms.com/blog/wp-content/uploads/2019/10/protocolo-de-transferencia-de-archivos-featured.jpg" width="400px" height="220px">
+
+</div>
+
+</div>
+
+</body>
+</html>

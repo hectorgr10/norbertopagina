@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>COMPRESIÓN DE DATOS</title>
+  <style>
+    body {
+      background-color: #333; /* Fondo oscuro para el cuerpo */
+      color: white; /* Texto blanco por defecto */
+      font-family: Arial, sans-serif;
+    }
+    table {
+      width: 60%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background-color: #444; /* Fondo gris oscuro para la tabla */
+    }
+    th, td {
+      padding: 10px;
+      border: 1px solid #666;
+      text-align: center;
+    }
+    th {
+      background-color: #555; /* Fondo ligeramente más claro para los encabezados */
+    }
+    tr:nth-child(even) {
+      background-color: #666; /* Fondo alterno para filas pares */
+    }
+    tr:nth-child(odd) {
+      background-color: #555; /* Fondo alterno para filas impares */
+    }
+  </style>
+</head>
+<h1 style="background: grey; color: black;" ><center>2.1 COMPRESIÓN DE DATOS</center></h1> <button onclick="window.location.href='intro.html'" 
+style="
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+">
+  Regresar
+</button>
+<center>
+
+    <p>
+        La compresión de datos surgió como una solución para reducir el tamaño de archivos digitales.<br>
+        Su objetivo principal es almacenar información de manera eficiente y ahorrar espacio.<br>
+        También permite transmitir datos más rápido en redes y dispositivos electrónicos.<br>
+        Los primeros métodos de compresión surgieron con las telecomunicaciones y la informática.<br>
+        Desde entonces, la compresión se ha convertido en una herramienta clave en el mundo digital.<br>
+        <br><img src="https://significado.com/wp-content/uploads/2014/06/compresion.png" width="380px" height="200px">
+    </p>
+<br>
+
+    <h3>Compresión sin pérdida (Lossless)</h3>
+    <p>
+        La compresión sin pérdida conserva la información original sin perder calidad.<br>
+        Se utiliza en archivos donde cada dato es importante, como documentos y programas.<br>
+        Métodos como ZIP, RAR y algoritmos como Huffman son ampliamente usados.<br>
+        Esta técnica garantiza que el archivo pueda reconstruirse exactamente como el original.<br>
+        Es ideal para datos sensibles, científicos o de texto.<br>
+        <br><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbCfgGPtF5l1jSmaY5sS14gwsaj45Ho5jvSw&s" width="420px" height="200px">
+    </p>
+<br><br>
+
+<h2>Video Sobre Compresion de Datos</h2><br>
+<div style="width: 260px; height: 440px; overflow: hidden; border-radius: 20px; position: relative;">
+
+    <iframe 
+        src="https://drive.google.com/file/d/1n_qRMnr5qeqRr5jcwMeajMsbNEeISKGG/preview"
+        allow="autoplay"
+        style="
+            position: absolute;
+            top: -20px;
+            left: -60px;
+            width: 380px;
+            height: 480px;
+            border: none;
+        ">
+    </iframe>
+
+</div>
+<br><br>
+
+    <h3>Compresión con pérdida (Lossy)</h3>
+    <p>
+        La compresión con pérdida elimina partes de la información para reducir más el tamaño.<br>
+        Se usa en imágenes, video y audio donde cierta pérdida no afecta la calidad percibida.<br>
+        Formatos como MP3, JPEG y MP4 utilizan este tipo de compresión.<br>
+        Reduce significativamente el peso de los archivos multimedia.<br>
+        Su objetivo es lograr un equilibrio entre calidad y tamaño reducido.<br>
+        <br><img src="https://www.arkthinker.com/images/edit-image/lossy-vs-lossless-compression/lossy-vs-lossless-compression.jpg" width="380px" height="120px">
+    </p>
+<br>
+
+    <h3>Algoritmo Huffman</h3>
+    <p>
+        El algoritmo de Huffman fue creado en 1952 para comprimir datos sin pérdida.<br>
+        Asigna códigos más cortos a los símbolos que se repiten con mayor frecuencia.<br>
+        Esto reduce el tamaño total del archivo sin alterar la información.<br>
+        Huffman es uno de los métodos más utilizados en compresores y formatos actuales.<br>
+        Está presente en ZIP, PNG y muchas aplicaciones modernas.<br>
+        <br><img src="https://user-images.githubusercontent.com/50625677/233080625-86cf5375-9059-41fa-95b7-c2a80031a02f.png" width="300px" height="200px">
+    </p>
+<br>
+
+    <h3>LZW (Lempel–Ziv–Welch)</h3>
+    <p>
+        LZW fue desarrollado en los años ochenta como un método de compresión sin pérdida.<br>
+        Funciona creando un diccionario de patrones repetidos dentro del archivo.<br>
+        Cuantos más patrones se repiten, mayor es la reducción lograda.<br>
+        Es usado en formatos como GIF, TIFF y en herramientas de compresión clásicas.<br>
+        Fue uno de los primeros algoritmos eficientes para imágenes y texto.<br>
+        <br><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRo1K2itrWxFHBLzgFY3l_pveLljIHpKNKeQ&s" width="350px" height="230px">
+    </p>
+<br>
+
+    <h3>Compresión de imágenes</h3>
+    <p>
+        Las primeras técnicas buscaban reducir el tamaño sin distorsionar la imagen.<br>
+        Con el tiempo surgieron métodos con pérdida como JPEG para mayor reducción.<br>
+        Estas técnicas analizan patrones de color y textura para disminuir datos repetidos.<br>
+        Hoy en día se usan formatos como PNG, JPEG y WebP dependiendo de la calidad deseada.<br>
+        La compresión permite compartir imágenes más rápido en la web y dispositivos móviles.<br>
+        <br><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQval_7cHSn9q3BRx2LNPPmbVfc-Yr1Vcgc6A&s" width="300px" height="200px">
+    </p>
+<br>
+
+    <h3>Compresión de audio</h3>
+    <p>
+        La compresión de audio avanzó con la llegada del formato MP3 en los años noventa.<br>
+        Este método eliminaba sonidos que el oído humano no puede percibir fácilmente.<br>
+        Permitió almacenar miles de canciones en dispositivos pequeños por primera vez.<br>
+        A partir de MP3 surgieron otros formatos como AAC y OGG.<br>
+        La compresión transformó la industria musical y el consumo digital.<br>
+        <br><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmjycWOrxkTIybn7MoE3hOtR-2TL7SIVy_cg&s" width="380px" height="200px">
+    </p>
+<br>
+
+    <h3>Compresión de video</h3>
+    <p>
+        El video es uno de los datos más pesados que existen en el mundo digital.<br>
+        Los primeros formatos lograron reducir tamaño sin perder demasiada calidad.<br>
+        Con el tiempo surgieron estándares como MPEG, H.264 y H.265.<br>
+        Estos métodos permiten ver videos en streaming sin interrupciones.<br>
+        La compresión de video es esencial para plataformas como YouTube y Netflix.<br>
+        <br><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRA7phR51idqTshjjuAt8aEm3ee3ZM5rC1zw&s" width="390px" height="230px">
+    </p>
+
+</center>

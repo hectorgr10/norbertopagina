@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>COMPRESIÓN SIN PÉRDIDA</title>
+  <style>
+    body {
+      background-color: #333; /* Fondo oscuro para el cuerpo */
+      color: white; /* Texto blanco por defecto */
+      font-family: Arial, sans-serif;
+    }
+    table {
+      width: 60%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background-color: #444; /* Fondo gris oscuro para la tabla */
+    }
+    th, td {
+      padding: 10px;
+      border: 1px solid #666;
+      text-align: center;
+    }
+    th {
+      background-color: #555; /* Fondo ligeramente más claro para los encabezados */
+    }
+    tr:nth-child(even) {
+      background-color: #666; /* Fondo alterno para filas pares */
+    }
+    tr:nth-child(odd) {
+      background-color: #555; /* Fondo alterno para filas impares */
+    }
+  </style>
+</head>
+<h1 style="background: grey; color: black;" ><center>2.4 COMPRESIÓN SIN PÉRDIDA (LOSSLESS)</center></h1> <button onclick="window.location.href='intro.html'" 
+style="
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+">
+  Regresar
+</button>
+<center>
+    <p>
+        La compresión sin pérdida reduce el tamaño de los datos sin eliminar información.<br>
+        Esto significa que, al descomprimir, el archivo vuelve a ser exactamente igual al original.<br>
+        Es esencial en documentos, texto, programas y datos donde cada carácter es importante.<br>
+        Se utiliza ampliamente en formatos como PNG, GIF, ZIP, RAR y archivos científicos.<br>
+        Permite almacenar información con total precisión sin afectar la calidad o el contenido.<br>
+        Es una de las técnicas más confiables para preservar datos sensibles y exactos.<br>
+        <br><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2D7z-qIsFBMWemSukIvUPEkVUV__cMWSLJA&s" width="350px" height="230px">
+    </p>
+<br>
+
+    <h3>¿Cómo funciona?</h3>
+    <p>
+        Analiza los datos para encontrar patrones repetidos o secuencias redundantes.<br>
+        Estos patrones se reemplazan con códigos más cortos y fáciles de almacenar.<br>
+        El algoritmo guarda las instrucciones necesarias para reconstruir los datos después.<br>
+        No elimina información, sino que reorganiza los datos de forma más eficiente.<br>
+        Su objetivo principal es reducir tamaño sin comprometer la integridad del archivo.<br>
+        Este proceso es completamente reversible y garantiza recuperación total.<br>
+        <br><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Iw9g8t3QAX5KD38YPeHD6rKJzOX-WUQJkw&s" width="300px" height="200px">
+    </p>
+<br>
+
+    <h3>Ventajas de la compresión sin pérdida</h3>
+    <p>
+        Recupera el 100% de los datos originales sin ningún tipo de degradación.<br>
+        Ideal para texto, código fuente, imágenes con transparencia o datos técnicos.<br>
+        Mantiene precisión absoluta, por lo que es útil en investigación y análisis.<br>
+        No altera colores, detalles, números ni estructuras internas del archivo.<br>
+        Su fiabilidad la convierte en un estándar en informática y almacenamiento digital.<br>
+        Los archivos comprimidos pueden abrirse miles de veces sin perder calidad.<br>
+        <br><img src="https://www.svchkr.com/wp-content/uploads/2024/01/compression.webp" width="400px" height="150px">
+    </p>
+<br>
+
+    <h3>Limitaciones</h3>
+    <p>
+        La reducción de tamaño suele ser menor que en los métodos con pérdida.<br>
+        No es tan efectiva en videos, fotografías o música con datos muy complejos.<br>
+        Puede generar archivos más grandes que la compresión con pérdida.<br>
+        Requiere más tiempo de procesamiento en ciertos algoritmos avanzados.<br>
+        No siempre puede disminuir drásticamente el tamaño si los datos no se repiten.<br>
+        Aun así, sigue siendo la opción más segura y precisa en datos importantes.<br>
+        <br><img src="https://thehotskills.com/wp-content/uploads/2024/03/Lossy-vs-Lossless.jpg" width="350px" height="300px">
+    </p>
+<br>
+
+    <h3>Ejemplos de algoritmos sin pérdida</h3>
+    <p>
+        LZ77 y LZ78, utilizados en formatos ZIP y herramientas de compresión conocidas.<br>
+        LZW, presente en GIF, TIFF y algunos modos de compresión de PNG.<br>
+        Huffman, uno de los algoritmos más usados para asignar códigos eficientes.<br>
+        Deflate, una combinación de LZ77 y Huffman usada en ZIP y en la web moderna.<br>
+        Brotli y Zstandard, tecnologías actuales con mayor velocidad y eficiencia.<br>
+        Estos algoritmos permiten reducir datos manteniendo calidad absoluta.<br>
+        <br><img src="https://i.ytimg.com/vi/82bV_OECYvI/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCHrS5ESPKE_We1yr5LMHSjz4pF3w" width="400px" height="300px">
+    </p>
+
+</center>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Clasificación de los Servidores</title>
+
+  <style>
+
+    body{
+      margin:0;
+      background:#252525;
+      color:white;
+      font-family:Arial, sans-serif;
+      text-align:center;
+    }
+
+    .titulo{
+      background:gray;
+      color:black;
+      padding:24px;
+      font-size:32px;
+      font-weight:bold;
+      letter-spacing:1px;
+    }
+
+    .contenedor{
+      width:92%;
+      margin:auto;
+      padding:30px 0;
+    }
+
+    .intro{
+      background:#3c3c3c;
+      padding:30px;
+      border-radius:20px;
+      margin-bottom:35px;
+    }
+
+    .intro img{
+      margin-top:20px;
+      border-radius:12px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:25px;
+      margin-top:20px;
+    }
+
+    .card{
+      background:#474747;
+      padding:25px;
+      border-radius:18px;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:scale(1.02);
+    }
+
+    .card h2{
+      background:#5a5a5a;
+      padding:12px;
+      border-radius:10px;
+      font-size:24px;
+    }
+
+    .card img{
+      margin-top:18px;
+      border-radius:12px;
+    }
+
+    p{
+      line-height:1.8;
+    }
+
+    button{
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      background-color: black;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<button onclick="window.location.href='intro.html'">
+Regresar
+</button>
+
+<div class="titulo">
+2.1 CARACTERÍSTICAS PRINCIPALES
+</div>
+
+<div class="contenedor">
+
+<div class="intro">
+
+<p>
+Los servidores son equipos o sistemas especializados que permiten ofrecer servicios, recursos y almacenamiento a otras computadoras dentro de una red.<br>
+Su función principal es administrar información y responder solicitudes realizadas por usuarios o dispositivos conectados.<br>
+Existen diferentes tipos de servidores dependiendo de las tareas que realizan y de las necesidades de una organización.<br>
+La clasificación de los servidores permite identificar sus características, funciones y formas de operación.<br>
+Algunos servidores se enfocan en almacenar archivos, otros en administrar páginas web, correos electrónicos o bases de datos.<br>
+Gracias a ellos es posible el funcionamiento de Internet, aplicaciones empresariales y servicios digitales modernos.<br>
+Actualmente los servidores son fundamentales para empresas, escuelas, bancos y plataformas tecnológicas.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDQzmSMazj9yTJKCsM8ybesonWy6AmeKsW1g&s" width="320px" height="190px">
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>SERVIDOR DE ARCHIVOS</h2>
+
+<p>
+El servidor de archivos se encarga de almacenar y administrar documentos dentro de una red.<br>
+Permite que varios usuarios compartan archivos de manera organizada y segura.<br>
+Estos servidores facilitan el acceso remoto a documentos importantes desde diferentes equipos.<br>
+Además, ayudan a realizar copias de seguridad y proteger la información empresarial.<br>
+Son ampliamente utilizados en oficinas, escuelas y empresas.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgmaid30Bmvux4t6hypBz5b0rELePV2b5UMA&s" width="240px" height="250px">
+
+</div>
+
+<div class="card">
+
+<h2>SERVIDOR WEB</h2>
+
+<p>
+El servidor web tiene la función de alojar páginas y sitios de Internet.<br>
+Cuando un usuario accede a una página desde su navegador, el servidor web envía la información solicitada.<br>
+Estos servidores utilizan protocolos como HTTP y HTTPS para la comunicación.<br>
+Además, permiten mostrar imágenes, videos y aplicaciones web modernas.<br>
+Entre los más conocidos se encuentran Apache y Nginx.<br>
+</p>
+
+<img src="https://tic360.net/wp-content/uploads/2020/04/servidor-archivos-coru%C3%B1a-informatica.jpg" width="290px" height="200px">
+
+</div>
+
+<div class="card">
+
+<h2>SERVIDOR DE BASES DE DATOS</h2>
+
+<p>
+Los servidores de bases de datos almacenan y administran grandes cantidades de información organizada.<br>
+Permiten consultar, modificar y proteger datos utilizados por aplicaciones y sistemas.<br>
+Son fundamentales en bancos, hospitales, escuelas y empresas comerciales.<br>
+Trabajan con sistemas gestores como MySQL, Oracle y SQL Server.<br>
+Además, garantizan rapidez y seguridad en el manejo de información.<br>
+</p>
+
+<img src="https://www.ovhcloud.com/sites/default/files/styles/desktop_full_width/public/2021-12/database_hero-1.png" width="300px" height="180px">
+
+</div>
+
+<div class="card">
+
+<h2>SERVIDOR DE CORREO ELECTRÓNICO</h2>
+
+<p>
+El servidor de correo electrónico administra el envío y recepción de mensajes digitales.<br>
+Permite la comunicación mediante cuentas de correo dentro de Internet.<br>
+Estos servidores almacenan mensajes, contactos y archivos adjuntos.<br>
+Protocolos como SMTP, POP3 e IMAP son utilizados para su funcionamiento.<br>
+Actualmente son indispensables para empresas y organizaciones.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-y4LZzCucPnuIgEhH8kmJZ7BKnX8npxMvhA&s" width="300px" height="170px">
+
+</div>
+
+<div class="card">
+
+<h2>SERVIDOR DNS</h2>
+
+<p>
+El servidor DNS se encarga de traducir nombres de dominio en direcciones IP.<br>
+Gracias a este sistema, las personas pueden acceder a páginas web utilizando nombres fáciles de recordar.<br>
+Sin los servidores DNS sería necesario escribir direcciones numéricas complejas.<br>
+Estos servidores mejoran la velocidad y organización de la navegación en Internet.<br>
+Son fundamentales para la infraestructura global de la web.<br>
+</p>
+
+<img src="https://cdn-nv.mo.cloudinary.net/media/uploads/2022/02/que-es-el-dns.jpg" width="290px" height="160px">
+
+</div>
+
+<div class="card">
+
+<h2>SERVIDOR PROXY</h2>
+
+<p>
+El servidor proxy funciona como intermediario entre los usuarios e Internet.<br>
+Su objetivo es controlar el acceso a sitios web y mejorar la seguridad de la red.<br>
+También puede almacenar información temporal para acelerar la navegación.<br>
+Los proxies son utilizados en empresas y escuelas para filtrar contenido.<br>
+Además, ayudan a proteger la identidad y privacidad de los usuarios.<br>
+</p>
+
+<img src="https://support.knx.org/hc/article_attachments/360000188444/AddWindowsCredentials.gif" width="280px" height="180px">
+
+</div>
+
+<div class="card">
+
+<h2>SERVIDOR DE APLICACIONES</h2>
+
+<p>
+El servidor de aplicaciones permite ejecutar programas y servicios utilizados por múltiples usuarios.<br>
+Estos servidores procesan información y realizan tareas complejas dentro de una red.<br>
+Son utilizados en sistemas empresariales y aplicaciones web modernas.<br>
+Además, facilitan la comunicación entre bases de datos y programas informáticos.<br>
+Actualmente son esenciales para plataformas digitales.<br>
+</p>
+
+<img src="https://servidoresparasistemas.mx/wp-content/uploads/2023/12/0_u7B1ce-md1yWc8Qt.gif" width="260px" height="250px">
+
+</div>
+
+<div class="card">
+
+<h2>IMPORTANCIA DE LOS SERVIDORES</h2>
+
+<p>
+Los servidores son fundamentales para el funcionamiento de redes y servicios digitales.<br>
+Permiten almacenar información, administrar usuarios y compartir recursos de manera eficiente.<br>
+Gracias a ellos es posible acceder a páginas web, enviar correos y utilizar aplicaciones en línea.<br>
+Además, mejoran la organización, seguridad y velocidad en el manejo de datos.<br>
+Hoy en día forman parte esencial de la infraestructura tecnológica mundial.<br>
+</p>
+
+<img src="https://www.ionos.mx/digitalguide/fileadmin/_processed_/0/9/csm_client-server-modell-us_2f314afbee.webp" width="300px" height="180px">
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

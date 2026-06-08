@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>COMPRESION CON PERDIDA</title>
+  <style>
+    body {
+      background-color: #333; /* Fondo oscuro para el cuerpo */
+      color: white; /* Texto blanco por defecto */
+      font-family: Arial, sans-serif;
+    }
+    table {
+      width: 60%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background-color: #444; /* Fondo gris oscuro para la tabla */
+    }
+    th, td {
+      padding: 10px;
+      border: 1px solid #666;
+      text-align: center;
+    }
+    th {
+      background-color: #555; /* Fondo ligeramente más claro para los encabezados */
+    }
+    tr:nth-child(even) {
+      background-color: #666; /* Fondo alterno para filas pares */
+    }
+    tr:nth-child(odd) {
+      background-color: #555; /* Fondo alterno para filas impares */
+    }
+  </style>
+</head>
+<h1 style="background: grey; color: black;" ><center>2.5 COMPRESION CON PERDIDA (LOSSY)</center></h1> <button onclick="window.location.href='intro.html'" 
+style="
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+">
+  Regresar
+</button>
+<center>
+
+    <h3>Compresión con pérdida (Lossy)</h3>
+    <p>
+        La compresión con pérdida reduce el tamaño del archivo eliminando parte de la información original.<br>
+        Se basa en descartar datos que no afectan de manera significativa la percepción del usuario.<br>
+        Es ampliamente utilizada en imágenes, audio y video para lograr un tamaño mucho menor.<br>
+        Aunque no permite recuperar el archivo original exactamente, mantiene una calidad aceptable.<br>
+        Los algoritmos están diseñados para que la pérdida sea casi imperceptible al ojo o al oído humano.<br>
+        Es la técnica más común en plataformas digitales debido a su gran eficiencia.<br>
+        <br><img src="https://kinsta.com/es/wp-content/uploads/sites/8/2018/05/Comparaci%C3%B3n-compresiones-con-p%C3%A9rdida.jpg" width="380px" height="150px">
+    </p>
+<br>
+
+    <h3>¿Cómo funciona?</h3>
+    <p>
+        Analiza los datos para identificar la información que tiene menor impacto visual o auditivo.<br>
+        Luego elimina detalles redundantes o imperceptibles al usuario promedio.<br>
+        Reduce la cantidad de datos necesarios para representar imágenes o sonidos.<br>
+        Utiliza modelos perceptuales que simulan cómo los humanos ven y escuchan.<br>
+        Después reorganiza y codifica la información restante para ocupar menos espacio.<br>
+        El proceso no es reversible, por lo que siempre hay pérdida de información.<br><br>
+
+        <h2>PNG VS JPG</h2>
+        <br><img src="https://www.imymac.es/images/mac-cleaner/png-vs-jpg.png" width="300px" height="200px">
+    </p>
+<br>
+
+    <h3>Ventajas de la compresión con pérdida</h3>
+    <p>
+        Permite obtener archivos extremadamente ligeros en comparación con los originales.<br>
+        Facilita la transmisión por internet, especialmente en streaming de video y música.<br>
+        Es ideal para redes sociales, contenido multimedia y almacenamiento masivo.<br>
+        Puede mantener una calidad visual o sonora muy alta con tamaños mínimos.<br>
+        Disminuye el consumo de datos móviles y acelera la carga de contenido en la web.<br>
+        Es la base de servicios modernos como YouTube, Spotify y plataformas similares.<br>
+        <br><img src="https://resizeimg.in/assets/blog/jpg-png-webp-comparison.webp" width="350px" height="250px">
+    </p>
+<br>
+
+    <h3>Desventajas</h3>
+    <p>
+        La calidad disminuye si se comprime demasiado el archivo.<br>
+        Los detalles finos pueden perderse en imágenes y videos de alta precisión.<br>
+        En audio, una compresión excesiva puede generar artefactos o sonidos metálicos.<br>
+        No puede restaurarse el archivo original exactamente como era.<br>
+        Al re-comprimir varias veces, la calidad se degrada aún más.<br>
+        Por ello, no se recomienda para archivos profesionales o científicos.<br><br>
+        <h2>PNG VS JPG</h2>
+        <br><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzdFz0wzt7qomj7ku9DsWxn_uCQNqkqVOs7Q&s" width="300px" height="200px"><br>
+    </p>
+<br>
+
+    <h3>Ejemplos de compresión con pérdida</h3>
+    <p>
+        JPEG, uno de los formatos más comunes para fotografías digitales.<br>
+        MP3, estándar que revolucionó la música al permitir archivos muy ligeros.<br>
+        AAC y OGG, utilizados en servicios de streaming y reproductores modernos.<br>
+        MP4 con códecs como H.264 y H.265, ampliamente usados en video digital.<br>
+        WebP y AVIF, formatos modernos que reducen tamaño manteniendo gran calidad visual.<br>
+        Todos estos métodos sacrifican datos para lograr archivos mucho más pequeños.<br>
+        <br><img src="https://filesplice.com/wp-content/uploads/2023/02/lossless-vs-lossy-compression-in-files.jpg" width="350px" height="200px">
+    </p>
+
+</center>

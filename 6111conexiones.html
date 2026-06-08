@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Conexión de base de datos en la web</title>
+
+  <style>
+    body{
+      margin:0;
+      background:#202020;
+      color:white;
+      font-family:Verdana, sans-serif;
+      text-align:center;
+    }
+
+    .encabezado{
+      background:gray;
+      color:black;
+      padding:24px;
+      font-size:32px;
+      font-weight:bold;
+    }
+
+    .contenedor{
+      width:92%;
+      margin:auto;
+      padding:30px 0;
+    }
+
+    .intro{
+      background:#383838;
+      padding:30px;
+      border-radius:18px;
+      margin-bottom:30px;
+    }
+
+    .intro img{
+      margin-top:20px;
+      border-radius:12px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:25px;
+      margin-top:20px;
+    }
+
+    .card{
+      background:#484848;
+      padding:25px;
+      border-radius:18px;
+    }
+
+    .card h2{
+      background:#5b5b5b;
+      padding:12px;
+      border-radius:10px;
+    }
+
+    .card img{
+      margin-top:18px;
+      border-radius:12px;
+    }
+
+    p{
+      line-height:1.8;
+    }
+
+    button{
+      position:fixed;
+      top:15px;
+      right:15px;
+      background:black;
+      color:white;
+      padding:10px 20px;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+    }
+  </style>
+</head>
+
+<body>
+
+<button onclick="window.location.href='intro.html'">
+Regresar
+</button>
+
+<div class="encabezado">
+6.1 CONEXIÓN DE BASE DE DATOS EN LA WEB
+</div>
+
+<div class="contenedor">
+
+<div class="intro">
+
+<p>
+La conexión de bases de datos en la web permite almacenar, consultar y administrar información dentro de aplicaciones y sitios web dinámicos.<br>
+Gracias a estas conexiones es posible guardar datos de usuarios, productos, formularios y sistemas administrativos.<br>
+Las bases de datos trabajan junto con servidores web y lenguajes de programación para procesar información en tiempo real.<br>
+Actualmente son fundamentales para el funcionamiento de plataformas digitales modernas.<br>
+La correcta conexión entre la web y la base de datos garantiza rapidez, organización y seguridad en el manejo de información.<br>
+</p>
+
+<img src="https://iexe.edu.mx/wp-content/uploads/2022/04/1.gif" width="350px" height="200px">
+
+</div>
+
+<br><br>
+<center>
+<div class="card">
+<h2>Video Sobre Base de Datos</h2><br>
+<div style="width: 260px; height: 440px; overflow: hidden; border-radius: 20px; position: relative;">
+
+    <iframe 
+        src="https://drive.google.com/file/d/1X9u7TCxtjSuZAfwWHzbUdSFeyFR9XV44/preview"
+        allow="autoplay"
+        style="
+            position: absolute;
+            top: -20px;
+            left: -60px;
+            width: 380px;
+            height: 480px;
+            border: none;
+        ">
+    </iframe>
+
+</div>
+</div>
+</center>
+<br>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>MYSQL</h2>
+
+<p>
+MySQL es uno de los sistemas de gestión de bases de datos más utilizados en aplicaciones web.<br>
+Permite almacenar grandes cantidades de información organizada en tablas.<br>
+Es compatible con múltiples lenguajes de programación como PHP y Python.<br>
+Además, destaca por su velocidad, estabilidad y facilidad de uso.<br>
+Actualmente es ampliamente utilizado en páginas web y sistemas empresariales.<br>
+</p>
+
+<img src="https://upload.wikimedia.org/wikipedia/en/d/dd/MySQL_logo.svg" width="220px" height="170px">
+
+</div>
+
+<div class="card">
+
+<h2>PHP Y BASES DE DATOS</h2>
+
+<p>
+PHP es un lenguaje de programación utilizado para desarrollar páginas dinámicas.<br>
+Permite conectar sitios web con bases de datos como MySQL.<br>
+Gracias a PHP es posible registrar usuarios, validar formularios y mostrar información automáticamente.<br>
+Además, facilita la comunicación entre servidor web y sistema de almacenamiento.<br>
+Es uno de los lenguajes más utilizados en desarrollo web tradicional.<br>
+</p>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/27/PHP-logo.svg" width="230px" height="160px">
+
+</div>
+
+<div class="card">
+
+<h2>SERVIDOR WEB</h2>
+
+<p>
+El servidor web es el encargado de procesar solicitudes realizadas desde navegadores.<br>
+Cuando un usuario envía información, el servidor se comunica con la base de datos.<br>
+Posteriormente devuelve resultados dinámicos al usuario mediante páginas web.<br>
+Servidores como Apache y NGINX son ampliamente utilizados para este proceso.<br>
+La conexión correcta entre servidor y base de datos es esencial para aplicaciones modernas.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaygXCiTmkpvvz8SiFX9sPIVWviaLj1Jk0iA&s" width="240px" height="150px">
+
+</div>
+
+<div class="card">
+
+<h2>CONSULTAS SQL</h2>
+
+<p>
+Las consultas SQL permiten manipular información dentro de bases de datos.<br>
+Mediante instrucciones SQL se pueden insertar, modificar y eliminar registros.<br>
+También es posible realizar búsquedas específicas y organizar información.<br>
+SQL es uno de los lenguajes más importantes en administración de bases de datos.<br>
+Actualmente es utilizado en millones de aplicaciones web y sistemas digitales.<br>
+</p>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Sql_data_base_with_logo.png" width="230px" height="120px">
+
+</div>
+
+<div class="card">
+
+<h2>PANEL PHPMYADMIN</h2>
+
+<p>
+phpMyAdmin es una herramienta gráfica utilizada para administrar bases de datos MySQL.<br>
+Permite crear tablas, ejecutar consultas y administrar registros desde navegador web.<br>
+Es ampliamente utilizado en servidores locales y servicios de hosting.<br>
+Además, facilita tareas administrativas sin necesidad de usar consola directamente.<br>
+Actualmente forma parte importante del desarrollo web con PHP y MySQL.<br>
+</p>
+
+<img src="https://soporte.hostgator.mx/hc/article_attachments/28438742888723" width="250px" height="170px">
+
+</div>
+
+<div class="card">
+
+<h2>FORMULARIOS WEB</h2>
+
+<p>
+Los formularios web permiten capturar información enviada por usuarios.<br>
+Estos datos pueden almacenarse automáticamente dentro de bases de datos.<br>
+Los formularios son utilizados en registros, inicios de sesión y sistemas administrativos.<br>
+Además, facilitan la interacción entre usuarios y aplicaciones web.<br>
+Actualmente forman parte esencial de páginas dinámicas y plataformas digitales.<br>
+</p>
+
+<img src="https://res.cloudinary.com/dqnjggegp/image/upload/v1684138366/growform-production/2023-05-15_09.12.05.gif" width="250px" height="170px">
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

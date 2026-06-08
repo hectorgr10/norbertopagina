@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Sistemas Operativos Multiusuario</title>
+
+  <style>
+
+    body{
+      margin:0;
+      background:#252525;
+      color:white;
+      font-family:Arial, sans-serif;
+      text-align:center;
+    }
+
+    .titulo{
+      background:gray;
+      color:black;
+      padding:24px;
+      font-size:30px;
+      font-weight:bold;
+      letter-spacing:1px;
+    }
+
+    .contenedor{
+      width:92%;
+      margin:auto;
+      padding:30px 0;
+    }
+
+    .intro{
+      background:#3c3c3c;
+      padding:30px;
+      border-radius:20px;
+      margin-bottom:35px;
+    }
+
+    .intro img{
+      margin-top:20px;
+      border-radius:12px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:25px;
+      margin-top:20px;
+    }
+
+    .card{
+      background:#474747;
+      padding:25px;
+      border-radius:18px;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:scale(1.02);
+    }
+
+    .card h2{
+      background:#5a5a5a;
+      padding:12px;
+      border-radius:10px;
+      font-size:24px;
+    }
+
+    .card img{
+      margin-top:18px;
+      border-radius:12px;
+    }
+
+    p{
+      line-height:1.8;
+    }
+
+    button{
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      background-color: black;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<button onclick="window.location.href='intro.html'">
+Regresar
+</button>
+
+<div class="titulo">
+1.1 HISTORIA DE LOS SISTEMAS OPERATIVOS MULTIUSUARIO (UNIX, LINUX, WINDOWS Y MACOS)
+</div>
+
+<div class="contenedor">
+
+<div class="intro">
+
+<p>
+Los sistemas operativos multiusuario surgieron con la necesidad de permitir que varias personas utilizaran una misma computadora al mismo tiempo.<br>
+Durante los primeros años de la informática, las computadoras eran equipos enormes y costosos, por lo que varias personas debían compartir sus recursos.<br>
+Gracias a esta necesidad nacieron sistemas capaces de administrar usuarios, memoria, procesos y dispositivos de forma simultánea.<br>
+Con el paso del tiempo, estos sistemas evolucionaron y dieron origen a plataformas modernas como UNIX, Linux, Windows y macOS.<br>
+Cada uno de estos sistemas aportó nuevas tecnologías, herramientas y formas de administrar computadoras personales y servidores.<br>
+Actualmente, los sistemas operativos multiusuario son fundamentales en empresas, escuelas y centros de datos.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8Wqun6xFZQCI4ngMipCWbCRz5gLTYnolJaA&s" width="320px" height="190px">
+
+</div>
+
+<br><br>
+<center>
+<div class="card">
+<h2>Video Sobre la Historia de Windows</h2><br>
+<div style="width: 260px; height: 440px; overflow: hidden; border-radius: 20px; position: relative;">
+
+    <iframe 
+        src="https://drive.google.com/file/d/1oUTOyJOyzr6hm1Z4lG-7rfb3tSMWYU8D/preview"
+        allow="autoplay"
+        style="
+            position: absolute;
+            top: -20px;
+            left: -60px;
+            width: 380px;
+            height: 480px;
+            border: none;
+        ">
+    </iframe>
+
+</div>
+</div>
+</center>
+<br>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>ORIGEN DE LOS SISTEMAS MULTIUSUARIO</h2>
+
+<p>
+Los primeros sistemas operativos multiusuario aparecieron en la década de 1960.<br>
+En esa época las computadoras eran utilizadas principalmente por universidades y gobiernos.<br>
+Debido a su alto costo, varias personas necesitaban acceder al mismo equipo desde diferentes terminales.<br>
+Los desarrolladores comenzaron a crear sistemas capaces de dividir el tiempo de procesamiento entre distintos usuarios.<br>
+Esta técnica fue conocida como “time sharing” o tiempo compartido.<br>
+Gracias a este avance, múltiples usuarios podían ejecutar programas simultáneamente.<br>
+</p>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/56/IBM_7044_at_NTT_Central_Statics_Institute.jpg" width="300px" height="180px">
+
+</div>
+
+<div class="card">
+
+<h2>UNIX</h2>
+
+<p>
+UNIX fue desarrollado en 1969 por los laboratorios Bell de AT&T.<br>
+Sus creadores fueron Ken Thompson y Dennis Ritchie.<br>
+Este sistema operativo destacó por ser estable, seguro y multitarea.<br>
+UNIX permitió que varios usuarios trabajaran simultáneamente en una misma computadora.<br>
+Además, introdujo conceptos importantes como permisos de archivos y procesos.<br>
+Tuvo gran influencia en el desarrollo de sistemas modernos.<br>
+</p>
+
+<img src="https://www.dongee.com/tutoriales/content/images/2023/12/image-75.png" width="300px" height="180px">
+
+</div>
+
+<div class="card">
+
+<h2>LINUX</h2>
+
+<p>
+Linux fue creado en 1991 por Linus Torvalds como un sistema inspirado en UNIX.<br>
+Su principal característica es ser software libre y de código abierto.<br>
+Linux ganó popularidad entre programadores y administradores de sistemas.<br>
+Gracias a su estabilidad y seguridad, comenzó a utilizarse en servidores y centros de datos.<br>
+Existen muchas distribuciones como Ubuntu, Debian y Fedora.<br>
+Actualmente Linux es fundamental en Internet y servidores modernos.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIc-G485mkGJORmjKwPOc6WKVERVAJv5B2-A&s" width="300px" height="180px">
+
+</div>
+
+<div class="card">
+
+<h2>WINDOWS</h2>
+
+<p>
+Microsoft Windows apareció en 1985 como una interfaz gráfica para MS-DOS.<br>
+Con el paso de los años evolucionó hasta convertirse en un sistema operativo completo.<br>
+Las versiones modernas incluyen funciones multiusuario y multitarea.<br>
+Windows facilitó el uso de computadoras gracias a su interfaz gráfica amigable.<br>
+Además, permitió el crecimiento de aplicaciones empresariales y personales.<br>
+Actualmente es uno de los sistemas más utilizados en computadoras personales.<br>
+</p>
+
+<img src="https://acf.geeknetic.es/imgri/imagenes/tutoriales/2019/1668-Windows-10-Todo-lo-que-necesitas-saber/muestra-2.jpg?f=webp" width="300px" height="180px">
+
+</div>
+
+<div class="card">
+
+<h2>MACOS</h2>
+
+<p>
+macOS es el sistema operativo desarrollado por Apple para computadoras Macintosh.<br>
+Sus primeras versiones aparecieron en 1984 con una interfaz gráfica innovadora.<br>
+Posteriormente evolucionó hasta convertirse en un sistema basado en UNIX.<br>
+Esto permitió incorporar funciones avanzadas de seguridad y multiusuario.<br>
+macOS se caracteriza por su diseño elegante y optimización con hardware Apple.<br>
+Actualmente es ampliamente utilizado por diseñadores y profesionales creativos.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8BLiU51EyRQfzWypAW97o9WZ8SjHjhhhm2w&s" width="300px" height="180px">
+
+</div>
+
+<div class="card">
+
+<h2>IMPORTANCIA DE LOS SISTEMAS MULTIUSUARIO</h2>
+
+<p>
+Los sistemas operativos multiusuario permiten que varias personas utilicen un mismo sistema simultáneamente.<br>
+Además, ofrecen seguridad mediante permisos personalizados y administración eficiente de recursos.<br>
+Gracias a ellos es posible el funcionamiento de servidores y plataformas digitales modernas.<br>
+También facilitan el trabajo colaborativo dentro de empresas y organizaciones.<br>
+Sin estos sistemas, muchas tecnologías modernas no podrían funcionar correctamente.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgwCs8urlfwCjnAwAYyzVxUxTdYTNrdn9fSQ&s" width="300px" height="180px">
+
+</div>
+
+<div class="card">
+
+<h2>EVOLUCIÓN ACTUAL</h2>
+
+<p>
+Actualmente los sistemas operativos continúan evolucionando constantemente.<br>
+Las nuevas versiones incluyen inteligencia artificial, mayor seguridad y compatibilidad con la nube.<br>
+Además, permiten acceso remoto desde cualquier parte del mundo.<br>
+La virtualización y los servicios en línea dependen de estas tecnologías.<br>
+La evolución de UNIX, Linux, Windows y macOS ha transformado completamente la informática moderna.<br>
+</p>
+
+<img src="https://educapedia.org/wp-content/uploads/2020/09/historia-de-los-sistemas-operativos.jpg" width="300px" height="180px">
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>MODULACION DE PULSOS CODIFICADOS (PCM)</title>
+  <style>
+    body {
+      background-color: #333; /* Fondo oscuro para el cuerpo */
+      color: white; /* Texto blanco por defecto */
+      font-family: Arial, sans-serif;
+    }
+    table {
+      width: 60%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background-color: #444; /* Fondo gris oscuro para la tabla */
+    }
+    th, td {
+      padding: 10px;
+      border: 1px solid #666;
+      text-align: center;
+    }
+    th {
+      background-color: #555; /* Fondo ligeramente más claro para los encabezados */
+    }
+    tr:nth-child(even) {
+      background-color: #666; /* Fondo alterno para filas pares */
+    }
+    tr:nth-child(odd) {
+      background-color: #555; /* Fondo alterno para filas impares */
+    }
+  </style>
+</head>
+<h1 style="background: grey; color: black;" ><center>4.5 MODULACION DE PULSOS CODIFICADOS (PCM)</center></h1> <button onclick="window.location.href='intro.html'" 
+style="
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+">
+  Regresar
+</button>
+<center>
+    <p>
+        PCM es un método que convierte el sonido analógico en datos digitales mediante muestras.<br>
+        Cada muestra registra la amplitud del sonido en un instante específico del tiempo.<br>
+        Este proceso genera archivos de alta calidad, pero con tamaños muy grandes.<br>
+        Por eso la compresión de audio reduce la cantidad de datos generados por PCM.<br>
+        Es la base de formatos como WAV, audio de CD y sistemas de grabación profesional.<br>
+        <br><img src="https://pc-solucion.es/wp-content/uploads/2018/05/QUE-ES-PCM.jpg" width="350px" height="200px">
+    </p>
+<br><br>
+
+<h2>Video Sobre La Radio</h2><br>
+<div style="width: 260px; height: 440px; overflow: hidden; border-radius: 20px; position: relative;">
+
+    <iframe 
+        src="https://drive.google.com/file/d/1p0DuRjBicGvwnr4qrG_uyd8ERklRR_ZQ/preview"
+        allow="autoplay"
+        style="
+            position: absolute;
+            top: -20px;
+            left: -60px;
+            width: 380px;
+            height: 480px;
+            border: none;
+        ">
+    </iframe>
+
+</div>
+
+<br><br>
+
+    <h3>Muestreo de la señal</h3>
+    <p>
+        PCM toma muestras del sonido varias veces por segundo para convertirlo a digital.<br>
+        Tasa de muestreo alta significa más detalle, pero también más datos a almacenar.<br>
+        En la compresión se reducen muestras innecesarias o redundantes sin afectar el sonido.<br>
+        Sistemas como MP3 analizan estas muestras para conservar solo las esenciales.<br>
+        Esto permite archivos mucho más livianos manteniendo buena calidad perceptual.<br>
+        <br><img src="https://www.uv.es/masefor/IMAGENES/senoidal%20muestreada.jpg" width="250px" height="200px">
+    </p>
+<br>
+
+    <h3>Cuantificación de la onda</h3>
+    <p>
+        Cada muestra se convierte en un número que representa su amplitud.<br>
+        Este proceso produce muchos valores, lo que aumenta el tamaño del archivo PCM.<br>
+        La compresión reduce precisión donde el oído no distingue cambios pequeños.<br>
+        Los algoritmos descartan variaciones imperceptibles para reducir los datos.<br>
+        Esto hace que el audio comprimido sea más ligero sin afectar la calidad percibida.<br>
+        <br><img src="https://www.mundomicroscopio.com/wp-content/uploads/2019/09/longitud_de_onda.png" width="400px" height="200px">
+    </p>
+<br>
+
+    <h3>Profundidad de bits en PCM</h3>
+    <p>
+        La profundidad de bits determina cuánta información contiene cada muestra de audio.<br>
+        PCM usa 16, 24 o incluso 32 bits para lograr sonidos limpios y detallados.<br>
+        Una mayor cantidad de bits produce archivos más pesados que requieren compresión.<br>
+        La compresión reduce este valor cuando el oído no percibe diferencias significativas.<br>
+        Esto permite mantener buena calidad con menos datos numéricos por muestra.<br>
+    </p>
+            <br>
+    <h2>Guns N Roses - Nightrain Flac 44.1kHz 320kbps</h2>
+    <img src="https://cdn-images.dzcdn.net/images/cover/75c0f08e23dca1c8e25b298ee67a41d1/0x1900-000000-80-0-0.jpg" width="200px" height="200px"><br><br><br>
+<div style="
+    width: 260px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #111;
+    padding: 10px;
+">
+
+    <iframe 
+        src="https://drive.google.com/file/d/1Z_mgJb5wEvrlowlaeNohtUpXQ-ZT9VdT/preview"
+        width="100%"
+        height="80"
+        allow="autoplay"
+        style="border: none;">
+    </iframe>
+
+</div>
+    <br><br><br>
+<br>
+    <h3>PCM y compresión con pérdida</h3>
+    <p>
+        La compresión con pérdida analiza los datos PCM y elimina lo que el oído no percibe.<br>
+        Se descartan frecuencias altas, sonidos débiles o variaciones irrelevantes.<br>
+        Este proceso genera formatos ligeros como MP3, AAC u OGG.<br>
+        Aunque se pierde información, el sonido sigue siendo similar para la mayoría de personas.<br>
+        Es ideal para música en línea, streaming y almacenamiento en dispositivos móviles.<br>
+        <br><img src="https://images.wondershare.com/repairit/aticle/flac-and-mp3-comparison-1.jpg" width="450px" height="200px">
+    </p>
+<br>
+
+    <h3>PCM y compresión sin pérdida</h3>
+    <p>
+        La compresión sin pérdida toma los datos PCM y los reduce sin eliminar información.<br>
+        Métodos como FLAC o ALAC conservan la señal original al 100%.<br>
+        Esto permite recuperar el audio exacto una vez descomprimido.<br>
+        Es útil en archivado musical, producción y audio profesional.<br>
+        Reduce tamaño sin sacrificar nada de calidad original.<br>
+        <br><img src="https://www.grapevinebirmingham.com/wp-content/uploads/2021/02/Why-do-we-need-a-lossy-format-when-we-have-lossless.png" width="350px" height="200px">
+    </p>
+
+</center>

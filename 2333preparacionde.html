@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Preparación de la máquina virtual</title>
+
+  <style>
+
+    body{
+      margin:0;
+      background:#252525;
+      color:white;
+      font-family:Arial, sans-serif;
+      text-align:center;
+    }
+
+    .titulo{
+      background:gray;
+      color:black;
+      padding:24px;
+      font-size:30px;
+      font-weight:bold;
+      letter-spacing:1px;
+    }
+
+    .contenedor{
+      width:92%;
+      margin:auto;
+      padding:30px 0;
+    }
+
+    .intro{
+      background:#3c3c3c;
+      padding:30px;
+      border-radius:20px;
+      margin-bottom:35px;
+    }
+
+    .intro img{
+      margin-top:20px;
+      border-radius:12px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:25px;
+      margin-top:20px;
+    }
+
+    .card{
+      background:#474747;
+      padding:25px;
+      border-radius:18px;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:scale(1.02);
+    }
+
+    .card h2{
+      background:#5a5a5a;
+      padding:12px;
+      border-radius:10px;
+      font-size:22px;
+    }
+
+    .card img{
+      margin-top:18px;
+      border-radius:12px;
+    }
+
+    p{
+      line-height:1.8;
+    }
+
+    button{
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      background-color: black;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<button onclick="window.location.href='intro.html'">
+Regresar
+</button>
+
+<div class="titulo">
+2.3 PREPARACIÓN DE LA MÁQUINA VIRTUAL PARA LA INSTALACIÓN DE LINUX Y WINDOWS
+</div>
+
+<div class="contenedor">
+
+<div class="intro">
+
+<p>
+Las máquinas virtuales son entornos digitales que permiten ejecutar sistemas operativos dentro de otra computadora.<br>
+Gracias a la virtualización es posible instalar y probar sistemas como Linux y Windows sin modificar el sistema principal del equipo.<br>
+La preparación de una máquina virtual requiere configurar correctamente recursos como memoria RAM, almacenamiento y procesador.<br>
+Además, es necesario utilizar programas especializados capaces de crear entornos virtuales seguros y funcionales.<br>
+Las máquinas virtuales son ampliamente utilizadas en educación, empresas y laboratorios de informática.<br>
+Actualmente son herramientas fundamentales para el aprendizaje y administración de tecnologías modernas.<br>
+</p>
+
+<img src="https://learn.microsoft.com/es-es/troubleshoot/azure/virtual-machines/linux/media/serial-console-grub-single-user-mode/restart-button-ubuntu.gif" width="320px" height="280px">
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>CONCEPTO DE MÁQUINA VIRTUAL</h2>
+
+<p>
+Una máquina virtual es un sistema que simula el funcionamiento de una computadora física.<br>
+Permite instalar sistemas operativos dentro de un entorno aislado del equipo principal.<br>
+Cada máquina virtual funciona como si fuera una computadora independiente.<br>
+Esto facilita realizar pruebas y configuraciones sin afectar el sistema original.<br>
+Actualmente son utilizadas en servidores y prácticas académicas.<br>
+</p>
+
+<img src="https://sistemasoperativos502027821.wordpress.com/wp-content/uploads/2018/09/tenor.gif?w=220&h=165&crop=1" width="300px" height="260px">
+
+</div>
+
+<div class="card">
+
+<h2>SOFTWARE DE VIRTUALIZACIÓN</h2>
+
+<p>
+Para crear máquinas virtuales es necesario utilizar programas especializados.<br>
+Entre los más conocidos se encuentran VirtualBox, VMware y Hyper-V.<br>
+Estos programas permiten crear y administrar entornos virtuales fácilmente.<br>
+Además, ofrecen herramientas para configurar hardware virtual y redes internas.<br>
+Gracias a estas herramientas la virtualización se volvió accesible para estudiantes y empresas.<br>
+</p>
+
+<img src="https://blog.desdelinux.net/wp-content/uploads/2019/01/virtualbox-virtualizacion-imagen-destacada-blog-desdelinux.jpg" width="300px" height="190px">
+
+</div>
+
+<div class="card">
+
+<h2>ASIGNACIÓN DE MEMORIA RAM</h2>
+
+<p>
+La memoria RAM es uno de los recursos más importantes al crear una máquina virtual.<br>
+Es necesario asignar suficiente memoria para que el sistema operativo funcione correctamente.<br>
+Linux generalmente requiere menos RAM que Windows.<br>
+Una configuración adecuada mejora la velocidad y estabilidad del entorno virtual.<br>
+Actualmente se recomienda utilizar equipos con buena capacidad de memoria.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGoC0AodG6j28bOL9t-vrPLqFzCmBpjRXRgw&s" width="300px" height="180px">
+
+</div>
+
+<div class="card">
+
+<h2>DISCO DURO VIRTUAL</h2>
+
+<p>
+Las máquinas virtuales utilizan discos duros virtuales para almacenar sistemas y archivos.<br>
+Durante la configuración se debe definir el tamaño y tipo de almacenamiento.<br>
+Existen discos dinámicos y discos de tamaño fijo.<br>
+Windows suele requerir más espacio de almacenamiento que Linux.<br>
+Una correcta configuración mejora el rendimiento del sistema virtualizado.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROA858uZOFt7qXD11qCKRbkh3hTV1qmONkLQ&s" width="320px" height="200px">
+
+</div>
+
+<div class="card">
+
+<h2>INSTALACIÓN DE LINUX</h2>
+
+<p>
+La instalación de Linux comienza cargando una imagen ISO del sistema operativo.<br>
+Después se inicia el proceso mediante el asistente de instalación.<br>
+Linux ofrece distribuciones como Ubuntu, Debian y Fedora.<br>
+Estas distribuciones destacan por estabilidad y seguridad.<br>
+Además, Linux consume menos recursos y es ideal para virtualización.<br>
+</p>
+
+<img src="https://raymundopizano.com/blog/wp-content/uploads/2025/06/Ubuntu24_useramdpwd.gif" width="300px" height="180px">
+
+</div>
+
+<div class="card">
+
+<h2>INSTALACIÓN DE WINDOWS</h2>
+
+<p>
+La instalación de Windows en una máquina virtual requiere una imagen ISO del sistema operativo.<br>
+El asistente permite configurar idioma, particiones y usuarios.<br>
+Windows necesita mayores recursos de memoria y almacenamiento.<br>
+Este sistema operativo es ampliamente utilizado en oficinas y hogares.<br>
+La virtualización de Windows facilita prácticas académicas y pruebas de software.<br>
+</p>
+
+<img src="https://i.redd.it/vhlsftkjuvke1.gif" width="300px" height="180px">
+
+</div>
+
+<div class="card">
+
+<h2>CONFIGURACIÓN DE RED</h2>
+
+<p>
+Las máquinas virtuales pueden conectarse a redes locales e Internet.<br>
+El software de virtualización permite elegir distintos modos de conexión.<br>
+Entre ellos se encuentran NAT, puente y red interna.<br>
+Estas configuraciones permiten compartir archivos y acceder a servicios web.<br>
+La conectividad de red es fundamental en laboratorios virtuales.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ094wgphoicLLSLq09A7Kh5zSfiaAxKf66g&s" width="300px" height="180px">
+
+</div>
+
+<div class="card">
+
+<h2>IMPORTANCIA DE LA VIRTUALIZACIÓN</h2>
+
+<p>
+La virtualización es una tecnología fundamental en la informática moderna.<br>
+Permite ejecutar múltiples sistemas operativos en un mismo equipo.<br>
+Gracias a las máquinas virtuales es posible realizar pruebas de software de forma segura.<br>
+También facilitan el aprendizaje de administración de sistemas y redes.<br>
+Actualmente esta tecnología forma parte esencial de la computación en la nube.<br>
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThHmUV2WBs3JVhENGqu4LKAIBoDFHAfjOa7A&s" width="300px" height="180px">
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

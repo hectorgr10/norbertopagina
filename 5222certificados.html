@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Certificados de seguridad</title>
+
+  <style>
+    body{
+      margin:0;
+      background:#1f1f1f;
+      color:white;
+      font-family:Calibri, sans-serif;
+    }
+
+    .titulo{
+      background:gray;
+      color:black;
+      text-align:center;
+      padding:24px;
+      font-size:32px;
+      font-weight:bold;
+    }
+
+    .contenedor{
+      width:92%;
+      margin:auto;
+      padding:30px 0;
+    }
+
+    .inicio{
+      background:#383838;
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+      margin-bottom:35px;
+    }
+
+    .inicio img{
+      margin-top:20px;
+      border-radius:12px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:25px;
+      margin-top:20px;
+    }
+
+    .box{
+      background:#474747;
+      padding:25px;
+      border-radius:18px;
+      text-align:center;
+    }
+
+    .box h2{
+      background:#5a5a5a;
+      padding:12px;
+      border-radius:10px;
+    }
+
+    .box img{
+      margin-top:18px;
+      border-radius:12px;
+    }
+
+    .extra{
+      background:#383838;
+      margin-top:35px;
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+    }
+
+    p{
+      line-height:1.8;
+    }
+
+    ul{
+      list-style-position:inside;
+      padding:0;
+    }
+
+    li{
+      margin:10px 0;
+    }
+
+    button{
+      position:fixed;
+      top:15px;
+      right:15px;
+      background:black;
+      color:white;
+      padding:10px 20px;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+    }
+  </style>
+</head>
+
+<body>
+
+<button onclick="window.location.href='intro.html'">
+Regresar
+</button>
+
+<div class="titulo">
+5.2 CERTIFICADOS DE SEGURIDAD
+</div>
+
+<div class="contenedor">
+
+<div class="inicio">
+
+<p>
+Los certificados de seguridad son herramientas digitales utilizadas para proteger la información transmitida en Internet.<br>
+Estos certificados permiten cifrar datos entre servidores web y navegadores de usuarios.<br>
+Gracias a esta tecnología es posible realizar conexiones seguras en páginas web, tiendas en línea y plataformas digitales.<br>
+Los certificados ayudan a proteger contraseñas, datos personales y transacciones electrónicas.<br>
+Actualmente la mayoría de sitios modernos utilizan certificados SSL o TLS para garantizar mayor seguridad.<br>
+Además, los navegadores identifican las páginas seguras mediante el protocolo HTTPS y el ícono de candado.<br>
+</p>
+
+<img src="https://www.godaddy.com/resources/latam/wp-content/uploads//certificado-de-seguridad-medidas-proteger-sitio.gif" width="300px" height="200px">
+
+</div>
+<br><br>
+
+<center>
+
+<div class="grid" align="center">
+
+<div class="box" align="center">
+<h2>Video Sobre Certificados de Seguridad</h2><br>
+
+<iframe 
+src="https://drive.google.com/file/d/1zCOT5JPNg2CK5-mFCRoPUyPSpIPe5b-P/preview"
+width="260"
+height="440"
+allow="autoplay"
+frameborder="0">
+</iframe>
+
+</div>
+
+</div>
+
+</center>
+
+<br>
+
+<div class="grid">
+
+<div class="box">
+
+<h2>SSL</h2>
+
+<p>
+SSL significa Secure Sockets Layer.<br>
+Fue uno de los primeros protocolos creados para proteger conexiones en Internet.<br>
+Su función principal era cifrar la información transmitida entre cliente y servidor.<br>
+Aunque actualmente fue reemplazado por TLS, muchas personas siguen utilizando el término SSL.<br>
+Este sistema ayudó a mejorar la seguridad de las páginas web modernas.<br>
+</p>
+
+<img src="https://www.hostingplus.mx/wp-content/uploads/2023/07/blog_15418_large.jpg" width="270px" height="140px">
+
+</div>
+
+<div class="box">
+
+<h2>TLS</h2>
+
+<p>
+TLS significa Transport Layer Security y es la evolución moderna de SSL.<br>
+Ofrece mayor seguridad y mejores sistemas de cifrado para proteger la información.<br>
+Actualmente es el protocolo más utilizado en conexiones HTTPS.<br>
+TLS protege datos importantes como contraseñas y pagos electrónicos.<br>
+Además, ayuda a prevenir ataques e interceptación de información.<br>
+</p>
+
+<img src="https://sectigostore.com/blog/wp-content/uploads/2020/05/tls-1-3-tls-version.jpg" width="270px" height="140px">
+
+</div>
+
+<div class="box">
+
+<h2>HTTPS</h2>
+
+<p>
+HTTPS es la versión segura del protocolo HTTP utilizado en páginas web.<br>
+Funciona utilizando certificados SSL o TLS para cifrar la comunicación.<br>
+Los navegadores muestran un candado cuando la conexión es segura.<br>
+Actualmente HTTPS es indispensable en sitios web modernos.<br>
+Muchas plataformas requieren HTTPS para proteger la privacidad de los usuarios.<br>
+</p>
+
+<img src="https://www.keyfactor.com/wp-content/uploads/iStock-1252346549-1.jpg" width="280px" height="150px">
+
+</div>
+
+<div class="box">
+
+<h2>AUTORIDADES CERTIFICADORAS</h2>
+
+<p>
+Las autoridades certificadoras son organizaciones encargadas de emitir certificados digitales.<br>
+Verifican la autenticidad de sitios web y servidores antes de generar certificados.<br>
+Algunas autoridades conocidas son Let's Encrypt, DigiCert y GlobalSign.<br>
+Estas entidades ayudan a mantener la confianza y seguridad dentro de Internet.<br>
+Además, los navegadores reconocen certificados emitidos por organizaciones confiables.<br>
+</p>
+
+<img src="https://www.godaddy.com/resources/latam/wp-content/uploads//GoDaddy-sitio-no-seguro.gif" width="250px" height="170px">
+
+</div>
+
+</div>
+
+<div class="extra">
+
+<h2>VENTAJAS DE LOS CERTIFICADOS DE SEGURIDAD</h2>
+
+<ul>
+<li>Protegen información personal y contraseñas.</li>
+<li>Evitan robo de datos durante la conexión.</li>
+<li>Generan confianza en los usuarios.</li>
+<li>Mejoran la seguridad de sitios web.</li>
+<li>Permiten utilizar conexiones HTTPS.</li>
+<li>Ayudan a proteger transacciones electrónicas.</li>
+</ul>
+
+<img src="https://www.godaddy.com/resources/latam/wp-content/uploads//GoDaddy-https.gif" width="300px" height="200px">
+
+</div>
+
+<div class="extra">
+
+<h2>IMPORTANCIA ACTUAL</h2>
+
+<p>
+Los certificados de seguridad son fundamentales para proteger la información digital en Internet.<br>
+Actualmente millones de páginas utilizan HTTPS y sistemas de cifrado avanzados.<br>
+Además, ayudan a prevenir ataques informáticos y robo de datos personales.<br>
+Las empresas y plataformas digitales dependen de estas tecnologías para garantizar conexiones seguras.<br>
+La evolución de los certificados continúa fortaleciendo la seguridad y privacidad en la web moderna.<br>
+</p>
+
+<img src="https://www.godaddy.com/resources/latam/wp-content/uploads//GoDaddy-certificado-SSL-mejor-reputacion.gif" width="400px" height="220px">
+
+</div>
+
+</div>
+
+</body>
+</html>
